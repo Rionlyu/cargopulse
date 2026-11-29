@@ -1,0 +1,1 @@
+import {createRoot} from 'react-dom/client';import './fonts.css';import App from './App';import './workspace.css';createRoot(document.getElementById('root')!).render(<App/>);

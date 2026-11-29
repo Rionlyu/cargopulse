@@ -1,0 +1,50 @@
+{
+  "osm": {
+    "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+    "snapshot": "2024-01-01T21:21:15Z",
+    "download": "https://download.geofabrik.de/europe/poland/opolskie-240101-free.shp.zip",
+    "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "sha256": "8ec00222519ba78a6352f9d0aa5d30d3327c08e4deaf05174b330393a016e907"
+  },
+  "terrain": {
+    "attribution": "Mapzen Terrain Tiles; Europe terrain data produced using Copernicus data and information funded by the European Union – EU-DEM layers; SRTM/GMTED2010 courtesy of USGS.",
+    "source": "https://registry.opendata.aws/terrain-tiles/",
+    "tiles": [
+      {
+        "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N50/N50E016.hgt.gz",
+        "sha256": "deb8ab5c1b23228d364d06fc50a728feace59c54f0f1a9e8ea0d77d2efe6f467"
+      },
+      {
+        "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N50/N50E017.hgt.gz",
+        "sha256": "2b2a928a68802fae94b60079a1d56bde90d27ac9b5ecc808c79daf0fe2664090"
+      }
+    ],
+    "contourIntervalMetres": 20
+  },
+  "transform": "Local equirectangular; origin northwest, one map unit ≈ 10 metres. Generalized cartography, not a navigational map.",
+  "bounds": [
+    16.89,
+    50.2,
+    17.92,
+    50.76
+  ],
+  "counts": {
+    "wood": 1990,
+    "industry": 305,
+    "urban": 1619,
+    "field": 293,
+    "scrub": 15,
+    "water": 839,
+    "river": 144,
+    "stream": 541,
+    "rail": 740,
+    "secondary": 1339,
+    "major": 1061,
+    "street": 6132,
+    "tertiary": 2210,
+    "minor": 1004,
+    "building": 1259,
+    "contour": 342,
+    "indexContour": 111
+  }
+}
