@@ -22,6 +22,10 @@ Open **http://localhost:5173/**. Edits reload automatically. `npm run dev` is eq
 
 The timeline separates observation time from receipt time. Package status, transport and hub telemetry are seeded. A local operator handoff is a real user action and is stored in browser-local history where available. Handoffs are not synced between devices. Seeded identities are not an authorization service. No hardware integration, backend, simulation console or response-team tracking.
 
+## License
+
+The original CargoPulse application code is licensed under the [MIT License](LICENSE). Bundled map and terrain data, satellite imagery, flood observations, fonts and third-party dependencies retain their respective licenses and attribution requirements. See the [atlas notices](docs/atlas.md), [imagery and flood sources](docs/sources.md), and [Inter font license](docs/Inter-LICENSE.txt).
+
 ## Development
 
 - `npm run build && npm run preview`: type-check, build the production assets and serve them at http://localhost:4173/.
